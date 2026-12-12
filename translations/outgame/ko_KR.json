@@ -1,4 +1,7 @@
 {
+    "<color=#4CF37B>10絆pt</color>を消費して<color=#4CF37B>強化</color>しますか？": "<color=#4CF37B>인연 pt 10</color> 소모 후 <color=#4CF37B>강화</color>하시겠습니까?",
+    "<color=#4CF37B>{amount}絆pt</color>を消費して<color=#4CF37B>強化</color>しますか？": "<color=#4CF37B>인연 pt {amount}</color> 소모 후 <color=#4CF37B>강화</color>하시겠습니까?",
+    "<color=#4CF37B>{amount}覚醒pt</color>を消費して<color=#4CF37B>強化</color>しますか？": "<color=#4CF37B>각성 pt {amount}</color> 소모 후 <color=#4CF37B>강화</color>하시겠습니까?",
     "キャラクターを3人選択してください。": "캐릭터를 3명 선택해 주세요.",
     "キャラクターを{count}人選択してください。": "캐릭터를 {count}명 선택해 주세요.",
     "以下のBOX内容を獲得しました。": "BOX에서 다음 아이템을 획득했습니다.",
