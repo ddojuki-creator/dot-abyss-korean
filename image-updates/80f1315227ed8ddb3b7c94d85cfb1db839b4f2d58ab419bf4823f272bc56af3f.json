@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
+  "revision": 1,
+  "items": {
+    "BannerS_1092001": {
+      "sha256": "37dc9bee39d0d820d26e25c3c8b8683fef9ed6913f07dc1deaab00f30b9b117f",
+      "size": 158653,
+      "tag": "image-ko-20261215-01"
+    },
+    "EventLogo_1093001": {
+      "sha256": "94e0f9b9710ec3a378d9a573f17c4d10feb230544fca0ecfd24e26ff43b265b7",
+      "size": 267822,
+      "tag": "image-ko-20261215-01"
+    }
+  }
+}
