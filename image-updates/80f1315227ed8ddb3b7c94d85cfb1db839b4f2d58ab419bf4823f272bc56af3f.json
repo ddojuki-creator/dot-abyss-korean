@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
-  "revision": 8,
+  "revision": 9,
   "items": {
     "5000229": {
       "sha256": "46696d18ef2bc53df3f40c0f1fed682938c896ca400235b68c065d049dd675f1",
@@ -342,6 +342,36 @@
       "sha256": "8af30a6543d626a3134d04303a5d0655ededb324fc27fd7a06a014814f045356",
       "size": 248144,
       "tag": "image-ko-20261229-01"
+    },
+    "Gfont_Kkana_A_Nether": {
+      "sha256": "8aa0014254dda3e23b61352753ff24586e722f865055152a70271564a6af6464",
+      "size": 3931,
+      "tag": "image-ko-20270101-03"
+    },
+    "Gfont_Kkana_Be_Nether": {
+      "sha256": "6df8abddad834c642af1cc1b977cc3bdeddcc2e988c7cc85bf206636cf9a5f0f",
+      "size": 3884,
+      "tag": "image-ko-20270101-03"
+    },
+    "Gfont_Kkana_Pu_Nether": {
+      "sha256": "f6f280144b46a4feec0dc868fd769bc4b6a8c31fe3b857a5fd6b88188bf9aa7d",
+      "size": 715,
+      "tag": "image-ko-20270101-03"
+    },
+    "Gfont_Kkana_Re_Nether": {
+      "sha256": "8c3c3da0645d9621b9130226d98b0ebfddeb98c923b85ee4d5372ea75920cffb",
+      "size": 959,
+      "tag": "image-ko-20270101-03"
+    },
+    "Gfont_Kkana_Ru_Nether": {
+      "sha256": "cc98ebe1b6c33b8e8bd23961deddfc492691655899b7c1a3af9e236e3290f819",
+      "size": 4011,
+      "tag": "image-ko-20270101-03"
+    },
+    "Gfont_Kkana_Tu_S_Nether": {
+      "sha256": "64e42c7fbdc3ea115fa40bd900a1cbed0a295f022be7d71720d3135a83ba09a2",
+      "size": 1846,
+      "tag": "image-ko-20270101-03"
     },
     "LoginBonus_Logo_1020008": {
       "sha256": "ff7472e5dd86450797cf07afd7f9c240f3ba207719c86cdf4625becc56cbdd78",
