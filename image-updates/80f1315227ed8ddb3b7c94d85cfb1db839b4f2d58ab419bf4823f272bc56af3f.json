@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
-  "revision": 6,
+  "revision": 7,
   "items": {
     "BannerM_1700008": {
       "sha256": "2baef1f5c455a57fae75c91c61c67159fec304186636f84b492c5d3b53469534",
@@ -239,29 +239,29 @@
       "tag": "image-ko-20261229-01"
     },
     "GachaBg_7010042": {
-      "sha256": "83fa3ca0bfa05f7be6224767b803b234515991e6312194dc4fe11d26994b90ca",
-      "size": 2325158,
-      "tag": "image-ko-20261229-01"
+      "sha256": "e64db7bd111d17c4df2130234f5fcec84f0ef2a446b3b4d7b8b5c7da959bb0cb",
+      "size": 2393624,
+      "tag": "image-ko-20270101-01"
     },
     "GachaBg_7010043": {
-      "sha256": "fa497a5383f017a22d5a60596d8605d492b8a33ac25c82f3aa72b25655ea2b20",
-      "size": 4508884,
-      "tag": "image-ko-20261229-01"
+      "sha256": "8e4518405ce73af48ee7a50fd11fea8bb85ee01bf03674c0f65c38f2448a3d63",
+      "size": 4537375,
+      "tag": "image-ko-20270101-01"
     },
     "GachaBg_7010044": {
-      "sha256": "ed306b60878fae0834f64b743715c99c1ffc51d85e3ba42fd04fc5473ec45189",
-      "size": 2616766,
-      "tag": "image-ko-20261229-01"
+      "sha256": "da12537fb786e9a5319164d8f154713f52ade9b74027abeaef699fcb0d7fc4b8",
+      "size": 2695040,
+      "tag": "image-ko-20270101-01"
     },
     "GachaBg_7010047": {
-      "sha256": "7d07a9a0ef775399bac453c14a821bd9d7d0c966ce0357210efeb042ce32bdf5",
-      "size": 3493493,
-      "tag": "image-ko-20261229-01"
+      "sha256": "898148f28d7cc433175f9cc5c5a1d4317f10fb9a5e48987e8241e30884c2e5f4",
+      "size": 3558673,
+      "tag": "image-ko-20270101-01"
     },
     "GachaBg_7020011": {
-      "sha256": "801b8dee3e8863803b6905e1c4989dd667be949a97ed1b24bb1e37ae7b9856e8",
-      "size": 4365733,
-      "tag": "image-ko-20261229-01"
+      "sha256": "483df946ad025d0d1134d8c5cd157bbd0b7264ec0676f51a14ed25fa18528f43",
+      "size": 4531547,
+      "tag": "image-ko-20270101-01"
     },
     "GachaLogo_7010038": {
       "sha256": "03e688d0d330c2b60287c58ce4aac2c71ef0e1301cdaa7ed0a9deba6bcb9f826",
