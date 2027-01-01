@@ -1,8 +1,13 @@
 {
   "version": 1,
   "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
-  "revision": 7,
+  "revision": 8,
   "items": {
+    "5000229": {
+      "sha256": "46696d18ef2bc53df3f40c0f1fed682938c896ca400235b68c065d049dd675f1",
+      "size": 46090,
+      "tag": "image-ko-20270101-02"
+    },
     "BannerM_1700008": {
       "sha256": "2baef1f5c455a57fae75c91c61c67159fec304186636f84b492c5d3b53469534",
       "size": 1297511,
@@ -128,6 +133,26 @@
       "size": 167170,
       "tag": "image-ko-20261221-01"
     },
+    "Button_NetherTop1_Off": {
+      "sha256": "c5c951bfca446e4ef59b04b1bdd8afff2e661b56c749783420909ecbc24c4cff",
+      "size": 125503,
+      "tag": "image-ko-20270101-02"
+    },
+    "Button_NetherTop1_On": {
+      "sha256": "b30f6d032286776501ea8129f6bba263afacfe2c54bd2ecb232becd863fa3ec1",
+      "size": 124470,
+      "tag": "image-ko-20270101-02"
+    },
+    "Button_NetherTop2_Off": {
+      "sha256": "3e810b406153963d27c826371c055993905663a19541ca43a7a0d11426646666",
+      "size": 122889,
+      "tag": "image-ko-20270101-02"
+    },
+    "Button_NetherTop2_On": {
+      "sha256": "90d976004a52fdeea7ac5f3394825c7d7cbf3b510fcdffbaa014f1050c9731e4",
+      "size": 121258,
+      "tag": "image-ko-20270101-02"
+    },
     "CharaName_110101000": {
       "sha256": "3771a091e74ed0aafeca2421bec1f4adf7899c3dd6798fe360672d1404cadc2f",
       "size": 110485,
@@ -162,6 +187,16 @@
       "sha256": "1222274a8656ac7e7ad370a3be33a60bc13936d44c453e5d1341615b8ee69deb",
       "size": 33963,
       "tag": "image-ko-20261221-01"
+    },
+    "Common_Item_M_511200075": {
+      "sha256": "75f6a9cb57951dcd05dd5e9a4c273ba6260e7bf5bbaa501816cad60c2eb61cc4",
+      "size": 8968,
+      "tag": "image-ko-20270101-02"
+    },
+    "Common_Item_SS_511200075": {
+      "sha256": "f8454cc00948bd7905832ceaa6c4f8598199cc8faac5b4b5bed267afe8d2f3ba",
+      "size": 2120,
+      "tag": "image-ko-20270101-02"
     },
     "EventLogo_1020008": {
       "sha256": "ac4df126fd493852d072121165d38c18796c343157cecb37bbc973e88cc99ac3",
@@ -237,6 +272,11 @@
       "sha256": "f6b004d052382efe08f9bd5cc8adfbcdfd5a32da9e6de44adb1941611f6e88a0",
       "size": 2852082,
       "tag": "image-ko-20261229-01"
+    },
+    "GFont_NetherDropLineup": {
+      "sha256": "b3553fbd95d46ec5cb11ff9ea29e88836284339614d0f09dbfcc601e38e20224",
+      "size": 11402,
+      "tag": "image-ko-20270101-02"
     },
     "GachaBg_7010042": {
       "sha256": "e64db7bd111d17c4df2130234f5fcec84f0ef2a446b3b4d7b8b5c7da959bb0cb",
@@ -318,10 +358,20 @@
       "size": 442876,
       "tag": "image-ko-20261221-01"
     },
+    "ResearchRewards_1900001": {
+      "sha256": "391f5c638c351fc9a083195e3ccae3cbb6f28190f3daa6453aa91f3478cd7cdc",
+      "size": 1610182,
+      "tag": "image-ko-20270101-02"
+    },
     "TitleTag_6002004": {
       "sha256": "5b050861a7b7abbc85979e9f14d0c05fd5b7cc7f8a00e744ed8a68deedbfb4dd",
       "size": 87923,
       "tag": "image-ko-20261221-01"
+    },
+    "UnlockingResearchEffects": {
+      "sha256": "a5b287be4a8156f3a5390d7513ebed5e7939f3f80d24462518e68e7010a6bf5f",
+      "size": 42774,
+      "tag": "image-ko-20270101-02"
     }
   }
 }
